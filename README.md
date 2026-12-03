@@ -10,9 +10,9 @@ The Museum of Modern Art (MoMA) collected the original data by cataloging works 
 Peter Tran, Kate Yu, Chris Wei
 
 # Driving question
-How does the Museum of Modern Art’s collection differ from four different departments.
+How do acquisition patterns, represented artists, and artwork types differ across the four MoMA departments from the twentieth century?
 ### Sub-questions
-How many artworks did each MoMA department collect each decade, and how many different artists created those works in the 21st century?
+How many artworks did each MoMA department collect each decade, and how many different artists created those works in the 20th century?
 (We haven’t fully figured out all the subquestions yet, this is just our initial idea)
 
 # Data details
@@ -27,11 +27,11 @@ Our report will focus on data from 2000-2026 as we want to see how MoMA’s coll
 - artworks(object_id, title, date_text, medium, classification, department_id, date_acquired)
 - department(department_id, department)
 
-                                                                                                                                    ###Two data problems
+                                                                                                                                            ###Two data problems
 - We plan to check whether the data_text column in the artworks table contains different date formats, since it may impact us to analyze data.
 - We plan to check whether there are missing values in the classification column in the artworks table. Since our leading question is mainly focusing on different departments, the classification column plays an important role for our following data analysis.
 
-                                                                                                                                    ###3 new sql methods
+###3 new sql methods
 - CASE WHEN: We plan to use it in the data exploration part, and this new method can help us classify artworks based on their creation year.
 - NULLIF: We plan to use it in the data audit part, since it can help convert empty value into NULL. We will mainly use it to check for missing values in the classification and date_text columns.
 - WITH (CTE): We plan to use it in the data exploration part, so it can help us calculate and compare the number of artworks across different departments. 
